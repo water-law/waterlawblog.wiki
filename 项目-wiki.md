@@ -76,7 +76,7 @@ INSTALLED_APPS = [
     ...
 ]
 ```
-
+或者直接使用 第 7 步中的脚本启动，脚本中使用 gunicorn 模块 启动 gunicorn
 5. 安装 docker 并构建 docker 容器
 
    从项目中的 Dockfile 中构建 docker 容器， 并打上标签名为 waterlaw:blog
